@@ -1,20 +1,20 @@
 # Application de Gestion de Contacts avec Firebase
 
-## 📱 Description
+## Description
 Application Android complète de gestion de contacts avec Firebase Realtime Database. Permet d'ajouter, modifier, supprimer et visualiser des contacts avec leurs informations (nom, téléphone, email, adresse).
 
-## ✨ Fonctionnalités
-- ✅ Ajouter de nouveaux contacts
-- ✅ Modifier les contacts existants
-- ✅ Supprimer des contacts avec confirmation
-- ✅ Voir les détails d'un contact
-- ✅ Appeler directement depuis l'application
-- ✅ Envoyer un email depuis l'application
-- ✅ Synchronisation en temps réel avec Firebase
-- ✅ Interface Material Design moderne
-- ✅ Liste vide avec message informatif
+##  Fonctionnalités
+- Ajouter de nouveaux contacts
+- Modifier les contacts existants
+- Supprimer des contacts avec confirmation
+- Voir les détails d'un contact
+- Appeler directement depuis l'application
+- Envoyer un email depuis l'application
+- Synchronisation en temps réel avec Firebase
+- Interface Material Design moderne
+- Liste vide avec message informatif
 
-## 🛠️ Technologies Utilisées
+## Technologies Utilisées
 - Java
 - Firebase Realtime Database
 - Android SDK
@@ -22,13 +22,13 @@ Application Android complète de gestion de contacts avec Firebase Realtime Data
 - RecyclerView
 - CardView
 
-## 📋 Prérequis
+## Prérequis
 - Android Studio Arctic Fox ou version ultérieure
 - JDK 8 ou supérieur
 - Compte Firebase (gratuit)
 - Appareil Android ou émulateur (API 24+)
 
-## 🚀 Installation et Configuration
+## Installation et Configuration
 
 ### Étape 1: Cloner/Importer le Projet
 1. Ouvrir Android Studio
@@ -95,7 +95,7 @@ contacts/
       └─ ...
 ```
 
-## 🎮 Utilisation
+## Utilisation
 
 ### Lancer l'Application
 1. Connecter un appareil Android ou lancer un émulateur
@@ -124,7 +124,7 @@ contacts/
 1. Cliquer sur un contact dans la liste
 2. Utiliser les boutons "Appeler" ou "Email" pour interagir
 
-## 📁 Structure du Projet
+## Structure du Projet
 ```
 ContactManagerApp/
 ├── app/
@@ -155,7 +155,7 @@ ContactManagerApp/
 └── settings.gradle
 ```
 
-## 🔧 Dépannage
+## Dépannage
 
 ### Problème: Erreur de synchronisation Gradle
 **Solution**: 
@@ -181,7 +181,7 @@ ContactManagerApp/
 - Vérifier dans Firebase Console que les données existent
 - Vérifier les règles de sécurité Firebase
 
-## 📊 Testez avec des Données Exemple
+## Testez avec des Données Exemple
 
 Vous pouvez ajouter manuellement des données de test dans Firebase Console:
 
@@ -209,7 +209,7 @@ Vous pouvez ajouter manuellement des données de test dans Firebase Console:
 }
 ```
 
-## 🔐 Sécurité (Pour Production)
+## Sécurité (Pour Production)
 
 Pour une application en production, implémentez:
 1. **Firebase Authentication** pour gérer les utilisateurs
@@ -217,7 +217,7 @@ Pour une application en production, implémentez:
 3. **Validation des données** côté client et serveur
 4. **Chiffrement des données sensibles**
 
-## 📝 Améliorations Possibles
+## Améliorations Possibles
 
 - Recherche de contacts
 - Tri des contacts (par nom, date)
@@ -229,14 +229,14 @@ Pour une application en production, implémentez:
 - Mode hors ligne
 - Thème sombre/clair
 
-## 📞 Support
+## Support
 
 Pour toute question:
 - Vérifier la documentation Firebase
 - Consulter Stack Overflow
 - Vérifier les logs dans Logcat
 
-## 📄 Licence
+## Licence
 
 Ce projet est fourni à des fins éducatives.
 
