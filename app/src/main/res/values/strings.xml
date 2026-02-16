@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestionnaire de Contacts</string>
+    <string name="add_contact">Ajouter un contact</string>
+    <string name="edit_contact">Modifier le contact</string>
+    <string name="delete_contact">Supprimer le contact</string>
+    <string name="contact_details">Détails du contact</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="name">Nom</string>
+    <string name="phone">Téléphone</string>
+    <string name="email">Email</string>
+    <string name="address">Adresse</string>
+    <string name="call">Appeler</string>
+    <string name="send_email">Envoyer un email</string>
+</resources>
